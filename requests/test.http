@@ -1,0 +1,51 @@
+POST http://localhost:5000/api/auth/register 
+Content-Type: application/json 
+
+{
+    "username": "rohan",
+    "email": "rohan@test.com",
+    "password": "123456"
+}
+
+###
+POST http://localhost:5000/api/auth/login 
+Content-Type: application/json 
+
+{
+    "email": "rohan@test.com",
+    "password": "123456"
+}
+
+###
+POST http://localhost:5000/api/auth/refresh-token 
+Content-Type: application/json 
+  
+{
+    "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YjA4YmNhMmMxMDBhZWM4ZGYwZDAwOSIsImlhdCI6MTc3MzE3Nzk3NSwiZXhwIjoxNzczNzgyNzc1fQ.IDmN2aanqLgB196xzj4l-0nCZnrkOL6kfj1xtOQcAfQ"
+
+
+
+}
+###
+GET http://localhost:5000/api/users/profile 
+Authorization: Bearer "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YjA4YmNhMmMxMDBhZWM4ZGYwZDAwOSIsImlhdCI6MTc3MzE4OTg5MCwiZXhwIjoxNzczMTkwNzkwfQ.K9XFkgk696fjXYRH5dF-anJbJjP4Ds4CI_3ssq9A_po"
+
+### Logout User
+POST http://localhost:5000/api/auth/logout
+Content-Type: application/json
+
+{
+  "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YjA4YmNhMmMxMDBhZWM4ZGYwZDAwOSIsImlhdCI6MTc3MzE5NzYwNCwiZXhwIjoxNzczMTk4NTA0fQ.JIphs8eeHiHr68-bbMyumpCGxzv4NU11q56vpXqDfm8"
+
+
+
+}
+###
+POST http://localhost:5000/api/auth/register 
+Content-Type: application/json 
+
+{
+    "name": "john",
+    "email": "tox",
+    "password": "12"
+}
